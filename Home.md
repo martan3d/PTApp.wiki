@@ -1,6 +1,8 @@
 Welcome to the PTApp wiki!
 
-The PTApp is designed to be the solution to programming my Dead Rail Protothrottle Receiver using an Android Phone or Tablet.  Although it looks similar to my PC App Programmer, I've made some small changes to make it a bit more user friendly. 
+The PTApp is designed to be the solution to programming my Dead Rail Protothrottle Receiver using an Android Phone or Tablet.  Although it looks similar to my PC App Programmer, I've made some small changes to make it a bit more user friendly.
+
+I've also added a way to program the Protothrottle itself. Or I will, it's not in the code yet, but the PT does have and option to read and write all of the configuration slots so I intend to put that in.
 
 This code is all python, written using the Beeware/Briefcase setup. Some java classes to access the Android parts of the code, specifically the USB/Serial port setup are required.
 
